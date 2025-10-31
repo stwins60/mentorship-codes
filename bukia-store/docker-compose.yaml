@@ -1,0 +1,17 @@
+services:
+  frontend:
+    container_name: bukia-store-frontend
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "5008:5008"
+    environment:
+      - BACKEND_URL=http://backend:5005/api/products
+  backend:
+    container_name: bukia-store-backend
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "5005:5005"

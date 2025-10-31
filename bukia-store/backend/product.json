@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse with USB receiver",
+    "price": 25.99
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "description": "RGB backlit mechanical keyboard with blue switches",
+    "price": 79.99
+  },
+  {
+    "name": "USB-C Hub",
+    "description": "5-in-1 USB-C hub with HDMI, USB 3.0, and SD card reader",
+    "price": 45.00
+  }
+]

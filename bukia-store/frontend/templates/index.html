@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Product List</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Product Catalog</h1>
+  <form action="/add" method="POST">
+    <input type="text" name="name" placeholder="Product Name" required>
+    <input type="text" name="description" placeholder="Description" required>
+    <input type="number" name="price" placeholder="Price" step="0.01" required>
+    <button type="submit">Add Product</button>
+  </form>
+
+  <ul>
+    {% for p in products %}
+      <li><a href="/product/{{ p.id }}">{{ p.name }}</a> - ${{ p.price }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
